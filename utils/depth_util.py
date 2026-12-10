@@ -86,7 +86,7 @@ def run_depth(config):
     ## RAFT arguments
     parser.add_argument('--small', action='store_true', help='use small model')
     parser.add_argument('--mixed_precision', default=True, help='use mixed precision')
-    parser.add_argument('--alternate_corr', action='store_true', help='use efficent correlation implementation')
+    parser.add_argument('--alternate_corr', action='store_true', help='use efficient correlation implementation')
     parser.add_argument('--name', default='epi_raft')
     parser.add_argument('--train', action='store_true', default=False)
     parser.add_argument('--inference', action='store_true', default=True)

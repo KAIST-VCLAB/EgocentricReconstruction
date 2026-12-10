@@ -100,7 +100,7 @@ Step 5: Texture Mapping
 
 ### Parameters
  - `step`:"2345" will make the program run step 2, 3, 4, and 5 in sequence.
- - `video_name`:"sponza" points the name of the folder that has `video.mp4` in it.
+ - `video_name`:"sponza" points to the name of the folder that has `video.mp4` in it.
  - `base_pth`: finetuned RAFT checkpoint path.
  - `depth_scale`: Scale of depth map image size compared to the input video.
  - `sample_ratio`: Every `sample_ratio` frame of the video will be used for depth estimation.
@@ -117,8 +117,8 @@ Step 5: Texture Mapping
  - `truncation_change`: Additional variable for adaptive truncation.
  - `weight_trunc_std`: Additional weight for adaptive truncation. Smaller value will give more weights for closer depth estimates.
  - `node_sample_interval`: Every `node_sample_interval` pixel values of depth maps will be used for mesh generation (TSDF accumulation). Value of 1 will use all depth estimates.
- - `min_sdf_cnt`: Only voxels (binoctree nodes) that was updated more than `min_sdf_cnt` will be used for mesh generation (dual marching cubes). From 0 to 5 should be OK for most cases. 
- - `sclae_simple`, `scale_bbox`, `spline_num`, `rendering_num`: Parameters of camera movement for visualization.
+ - `min_sdf_cnt`: Only voxels (binoctree nodes) that were updated more than `min_sdf_cnt` will be used for mesh generation (dual marching cubes). From 0 to 5 should be OK for most cases. 
+ - `scale_simple`, `scale_bbox`, `spline_num`, `rendering_num`: Parameters of camera movement for visualization.
  - `key_frame_num`: Number of representative input frames that will be used for texture mapping.
  - `result_rendering_record`: Set 1 to record a video.
  - `result_rendering_record_one_cycle_only`: Record once only.
