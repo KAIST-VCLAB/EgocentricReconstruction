@@ -23,7 +23,7 @@ def main(args):
     timestamps = []
 
     tic()
-    ## Load input videos and extriniscs
+    ## Load input videos and extrinsics
     input_video_dir = os.path.join(args.data_root_path, args.dir_input_video, args.video_name)
     extrinsics_csv_path = os.path.join(input_video_dir, args.input_trajectory_name + ".csv")
     total_video_frames_count, extrinsics = load_extrinsics_from_csv(extrinsics_csv_path, args.max_video_frames_count)
